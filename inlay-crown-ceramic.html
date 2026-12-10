@@ -385,7 +385,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)o
       <div class="kraft"><span class="pin" style="left:38%;"><svg width="30" height="38"><use href="#pin-red"/></svg></span>
         <div class="when"><svg class="w-ic" viewBox="2 14 56 60" aria-hidden="true"><g transform="translate(0.0 0.0) scale(1)"><path d="M18 18c-8 0-12 7-12 18 0 14 4 34 11 34 5 0 6-12 13-12s8 12 13 12c7 0 11-20 11-34 0-11-4-18-12-18-6 0-8 4-12 4s-6-4-12-4Z" fill="#fff" stroke="#8E7016" stroke-width="3.00" stroke-linejoin="round"/><rect x="22" y="21" width="16" height="9" rx="2" fill="#F3E6BE" stroke="#8E7016" stroke-width="1.5"/></g></svg>その先</div>
         <h3>自分の歯を残していく</h3>
-        <ul><li>作り直しの回数を減らして、歯を守る</li><li>奥歯のプレミアムは、かみ合わせの山と谷を細かく作る</li></ul>
+        <ul><li>作り直しの回数を減らして、歯を守る</li><li>プレミアムは、もとの歯に近い細かな形と色合いまで作り込む</li></ul>
         <a class="more" href="#k4">解説4　スタンダードとプレミアム →</a>
       </div>
     </div>
@@ -494,6 +494,21 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)o
   .sl-cost .c-n{font-size:14px;}
   .sl-cost a{font-size:16px;}
 }
+/* ===== よくあるご質問（2026-12-10） ===== */
+#faq{scroll-margin-top:16px;}
+.faq-m{border:1px solid var(--line);border-radius:12px;margin:4px 0 2px;overflow:hidden;}
+.faq-m .fm{padding:11px 14px;border-top:1px dashed var(--line);display:grid;gap:2px;}
+.faq-m .fm:first-child{border-top:none;}
+.faq-m .fm b{font-size:13.5px;color:var(--ink);line-height:1.6;}
+.faq-m .fm span{font-size:14px;color:var(--sage);font-weight:800;line-height:1.6;}
+.faq-m .fm small{font-size:12.5px;color:var(--ink-soft);line-height:1.7;}
+.kai p a{color:var(--sage);font-weight:800;}
+@media (min-width:1000px){
+  .faq-m .fm{grid-template-columns:1.1fr 1.4fr 1.6fr;gap:14px;align-items:baseline;padding:13px 18px;}
+  .faq-m .fm b{font-size:14.5px;}
+  .faq-m .fm span{font-size:15px;}
+  .faq-m .fm small{font-size:13.5px;}
+}
 </style>
         <line x1="240" y1="40" x2="240" y2="262" stroke="#E7EDEA" stroke-width="1.6"/>
         <g transform="translate(10,0)">
@@ -582,8 +597,53 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)o
     <div class="kai" id="k4">
       <span class="k-no">解説4</span>
       <h3>スタンダードとプレミアムは、何が違いますか</h3>
-      <p>違いは、作り手（技工士）の仕上げです。どちらも院長が認めた技工士が作ります。歯との境目がぴったり合う精度は、どちらも同じく高い水準です。</p><p><b>奥歯では、「よく噛めるか」が違います。</b>プレミアムは、かみ合わせの面の山と谷をより細かく作り、食べものを砕きやすい形に仕上げます。</p><p>素材は、ジルコニアやガラス系のセラミックを使います。どれを使うかは、院長が歯の状態に合わせて決めます。</p><figure class="k-fig"><img src="grade-occlusal.jpg" alt="プレミアムのかみ合わせの面のデッサン" loading="lazy"><figcaption>プレミアムは、かみ合わせの面の山と溝を、より細かく作ります。</figcaption></figure>
+      <p>違いは、作る技工士です。素材も、治療の手順も、15年保証も同じです。</p><p><b>どちらも、かみ合わせはきちんと作ります。</b>歯との境目がぴったり合う精度も、同じく高い水準です。入れるときには、院長がお口の中でかみ合わせを確かめて、整えます。</p><p>スタンダードは、経験のある技工士が作ります。しっかり噛めて、長く使える形に仕上げます。</p><p>プレミアムは、見た目とかみ合わせの作り込みを専門にする技工士が作ります。そのうえで、もとの歯に近い細かな山と溝、まわりの歯となじむ色合いまで仕上げます。</p><p>詰めもの（インレー）は、ご自身の歯との色の違いが出やすい治療です。プレミアムでは、その違いがより目立ちにくくなります。</p><p>奥歯は、スタンダードで十分にお使いいただけます。見た目や形の細かさまで求める方に、プレミアムをご用意しています。</p><p>素材については、<a href="#faq">よくあるご質問</a>にまとめています。</p><figure class="k-fig"><img src="grade-occlusal.jpg" alt="プレミアムのかみ合わせの面のデッサン" loading="lazy"><figcaption>プレミアムは、もとの歯に近い細かな形まで作り込みます。</figcaption></figure>
       <a class="back" href="#story">↑ 流れに戻る</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>よくあるご質問</span>
+    <h2 class="title"><span class="nb">素材と、作り方について、</span><span class="nb">よくいただくご質問</span></h2>
+
+    <div class="kai" id="q1">
+      <span class="k-no">ご質問1</span>
+      <h3>セラミックは、e.maxですか、ジルコニアですか</h3>
+      <p><b>基本的に、ジルコニアで作ります。</b>詰めもの（インレー）も、被せもの（クラウン）も同じです。スタンダードとプレミアムでも変わりません。</p>
+      <p>ジルコニアは、セラミックの中でも丈夫な素材です。薄く作れるので、歯を削る量を抑えやすくなります。</p>
+      <p>一方で、透明感は高くありません。そのため、ご自身の歯と並ぶ詰めもの（インレー）では、色の違いが出やすくなります。被せもの（クラウン）は歯の全体を覆うので、色合いを合わせやすくなります。</p>
+      <p>e.maxなどのガラス系のセラミックは、透明感があり、歯の色になじみやすい素材です。ただ、奥歯の強い力には、強さが足りない場合があります。そこで当院では、前から4番目・5番目の歯で、条件のよい場合に、院長の判断でe.maxを使うことがあります。</p>
+      <div class="faq-m">
+        <div class="fm"><b>奥歯の被せもの（クラウン）</b><span>ジルコニア</span><small>歯の全体を覆うので、色合いを合わせやすい</small></div>
+        <div class="fm"><b>奥歯の詰めもの（インレー）</b><span>ジルコニア</span><small>丈夫。色の違いは出やすいが、技工士の色合わせで小さくできる</small></div>
+        <div class="fm"><b>前から4番目・5番目の歯</b><span>ジルコニア。条件がよければe.max</span><small>どちらにするかは、院長が決める</small></div>
+        <div class="fm"><b>前歯（プレミアムのみ）</b><span>ジルコニア、またはジルコニアに透明感のあるセラミックを重ねたもの</span><small>色合いに合わせて選ぶ</small></div>
+      </div>
+    </div>
+
+    <div class="kai" id="q2">
+      <span class="k-no">ご質問2</span>
+      <h3>素材は、自分で選べますか</h3>
+      <p><b>素材は、院長が決めます。</b>歯の場所と、かみ合わせの力によって、合う素材が決まるためです。ご自身で選んでいただく形にはしていません。</p>
+      <p>どの素材で作るかは、始める前に理由と一緒にお伝えします。当院は、素材の名前よりも、歯とぴったり合っているか、誰がどう作るかを大切にしています。</p>
+    </div>
+
+    <div class="kai" id="q3">
+      <span class="k-no">ご質問3</span>
+      <h3>スタンダードでも、かみ合わせはきちんと作ってもらえますか</h3>
+      <p><b>はい。スタンダードもプレミアムも、かみ合わせはきちんと作ります。</b>歯との境目がぴったり合う精度も、同じく高い水準です。入れるときには、院長がお口の中でかみ合わせを確かめて、整えます。</p>
+      <p>違いは、作る技工士です。スタンダードは、経験のある技工士が作ります。プレミアムは、見た目とかみ合わせの作り込みを専門にする技工士が作ります。</p>
+      <p>くわしくは、<a href="#k4">解説4「スタンダードとプレミアムは、何が違いますか」</a>にまとめています。</p>
+    </div>
+
+    <div class="kai" id="q4">
+      <span class="k-no">ご質問4</span>
+      <h3>詰めもの（インレー）の色は、自分の歯と合いますか</h3>
+      <p><b>ジルコニアの詰めものは、ご自身の歯との色の違いが出やすい治療です。</b>透明感が高くない素材だからです。</p>
+      <p>この色の違いは、技工士の色合わせで小さくできます。プレミアムは色合わせまで作り込むので、違いがより目立ちにくくなります。</p>
+      <p>前歯は、見た目を大切にするため、プレミアムのみでお作りします。ジルコニアだけで作る方法と、ジルコニアの上に透明感のあるセラミックを重ねる方法があり、色合いに合わせて選びます。</p>
     </div>
   </div>
 </section>
@@ -610,7 +670,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden)o
 
 <nav class="pc-toc" aria-label="このページの目次">
   <div class="pt-h">このページの目次</div>
-  <ul><li><a href="#story" data-t="story">この先の流れ</a></li><li><a href="#cost" data-t="cost">費用と通院の回数</a></li><li><a href="#sim" data-t="sim">シミュレーション</a></li><li><a href="#kaisetsu" data-t="kaisetsu">解説</a><ul><li><a href="#k1" data-t="k1">解説1</a></li><li><a href="#k2" data-t="k2">解説2</a></li><li><a href="#k3" data-t="k3">解説3</a></li><li><a href="#k4" data-t="k4">解説4</a></li></ul></li><li><a href="#case" data-t="case">実際の症例</a></li><li><a href="#others" data-t="others">ほかの素材</a></li></ul>
+  <ul><li><a href="#story" data-t="story">この先の流れ</a></li><li><a href="#cost" data-t="cost">費用と通院の回数</a></li><li><a href="#sim" data-t="sim">シミュレーション</a></li><li><a href="#kaisetsu" data-t="kaisetsu">解説</a><ul><li><a href="#k1" data-t="k1">解説1</a></li><li><a href="#k2" data-t="k2">解説2</a></li><li><a href="#k3" data-t="k3">解説3</a></li><li><a href="#k4" data-t="k4">解説4</a></li></ul></li><li><a href="#faq" data-t="faq">よくあるご質問</a></li><li><a href="#case" data-t="case">実際の症例</a></li><li><a href="#others" data-t="others">ほかの素材</a></li></ul>
   <a class="pt-home" href="inlay-crown.html">← インレー・クラウン治療</a>
 </nav>
 <script>
